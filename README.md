@@ -1,6 +1,4 @@
-you delited my msg
-me mad :( 
-so i haxxorze ur acc again
+
 
 
 
